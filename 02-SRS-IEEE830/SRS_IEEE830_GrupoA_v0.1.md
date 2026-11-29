@@ -86,44 +86,45 @@
 
 - Se redactan de forma atómica, verificable y numerada (RF-01, RF-02, ...), indicando Entrada, Proceso y Salida (o formato: "El sistema deberá..."). Agrupados por módulos o cascos de uso del dominio logístico:
 
-#### 3.2.1 Módulo 1:
+#### 3.2.1 Módulo 1: Gestión de Usuarios y Roles
 
 **Gestión de Usuarios y Roles:** Registro, autentificación y permisos diferenciados (adminsitrador, gestor de almacén, repartidor).
 
-#### 3.2.2 Módulo 2:
+#### 3.2.2 Módulo 2: Gestión de Inventario y Almacenes
 
 **Gestión de Inventario y Almacenes:** Alta/baja/modificación de productos, consulta de stock tiempo real, alertas de stock mínimo y ubicación en almacén.
 
-#### 3.2.3 Módulo 3:
+#### 3.2.3 Módulo 3: Gestión de Pedidos y Envíos
 
 **Gestión de Pedidos y Envíos:** Creación de pedidos, asignación a almacén de origen, generación de etiquetas/códigos de seguimiento y actualización de estados (Pendientes, Preparado, En tránsito, Entregado, Incidencia).
 
-#### 3.2.4 Módulo 4:
+#### 3.2.4 Módulo 4: Gestión de Flota y Rutas
 
 **Gestión de Flota y Rutas:** Alta de vehículos (capacidad máxima en peso/volumen, disponibilidad), asignación de envíos a vehículos sin superar su capacidad y planificación/consulta de rutas.
 
-3.2.5 Módulo 5:
+#### 3.2.5 Módulo 5: Consultas e Informes
 
-**Consultas e Informes:** Historial de movimientos, trazabilidad de un envío por código y reportes básicos de entregas o incidencias.
+**Consultas e Informes:** Historial de movimientos de almacén, trazabilidad de un envío por código y reportes básicos de entregas o incidencias.
 
 ### 3.3 Requisitos de rendimiento:
 
-- Tiempos máximos de respuesta esperados en operaciones críticas (por ejemplo, consulta de estado de envío o actualización de invetario en menos de 2 segundos) y volumen estimado de pedidos/ usuarios concurrentes.
+Tiempos máximos de respuesta esperados en operaciones críticas (por ejemplo, consulta de estado de envío o actualización de invetario en menos de 2 segundos) y volumen estimado de pedidos/ usuarios concurrentes.
 
 ### 3.4 Modelo del dominio:
 
-- Estándares oblgatorios, arquitectura lógica definida (separación Modelo-Vista-Controlador), normativa aplicable (protección de datos de cliente/destinatarios) o limitaciones de entorno.
+Estándares oblgatorios, arquitectura lógica definida (separación Modelo-Vista-Controlador), normativa aplicable (protección de datos de cliente/destinatarios) o limitaciones de entorno.
 
 ### 3.5 Restricciones de diseño:
 
-- Numerados (`RNF-01`,`RNF-02`, ...) con métricas comprobables:
-  - **Seguridad:** Control de acceso por rol, cifrado de credenciales y trazabilidad (auditoría) de cambios de estado en los envíos.
-  - **Fiabilidad y Disponibilidad:** Integridad transaccional (no descontar stock si falla la creación del pedido) y recuperación ante fallos.
-  - **Usabilidad y Mantenibilidad:** Interfaz intuitiva para operarios y arquitectura modular desacoplada.
+Numerados (`RNF-01`,`RNF-02`, ...) con métricas comprobables:
+
+- **Seguridad:** Control de acceso por rol, cifrado de credenciales y trazabilidad (auditoría) de cambios de estado en los envíos.
+- **Fiabilidad y Disponibilidad:** Integridad transaccional (no descontar stock si falla la creación del pedido) y recuperación ante fallos.
+- **Usabilidad y Mantenibilidad:** Interfaz intuitiva para operarios y arquitectura modular desacoplada.
 
 ### 3.6 Atributos del sistema software:
 
-- Entidades principales de información que el sistema debe persistir (Usuarios, Almacenes, Productos, Pedidos, Líneas de Pedido, Envíos, Vehículos, Rutas), sus identificadores clave, relaciones y reglas de integridad (por ejemplo, un pedido no puede quedar sin almacén asignado ni un vehículo superar su carga máxima).
+Entidades principales de información que el sistema debe persistir (Usuarios, Almacenes, Productos, Pedidos, Líneas de Pedido, Envíos, Vehículos, Rutas), sus identificadores clave, relaciones y reglas de integridad (por ejemplo, un pedido no puede quedar sin almacén asignado ni un vehículo superar su carga máxima).
 
 ---
 
